@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Caches
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Local data
+data/
+interview_logs/
+*.db
+*.sqlite
+
+# IDE
+.vscode/
+.idea/

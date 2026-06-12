@@ -1,0 +1,27 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.6.0
+python-dotenv>=1.0.1
+
+# Vision / face
+opencv-python>=4.9.0.80
+mediapipe>=0.10.11
+numpy>=1.26.0
+
+# Audio (optional but recommended for lip-sync)
+sounddevice>=0.4.6
+
+# Azure AI Face SDK (current GA)
+azure-ai-vision-face>=1.0.0b1
+azure-core>=1.30.0
+
+# Tests
+pytest>=8.0.0
+
+# Optional: OpenAI explanations / summaries (only used if OPENAI_ENABLED=true)
+openai>=1.30.0
+
+# Optional: spoken-interview pipeline (only used if SPEECH_ENABLED=true)
+# Azure Speech SDK for server-side STT + neural TTS. The follow-up questions
+# reuse the `openai` package above via its AzureOpenAI client.
+azure-cognitiveservices-speech>=1.37.0
